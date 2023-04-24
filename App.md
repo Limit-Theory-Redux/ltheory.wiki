@@ -13,7 +13,7 @@ Path: "./script/Config/App.lua"
 | gameVersion  | string  | Game version |
 | userInitFilename  | string  | Local user settings file |
 | timeToResetToSplashscreen  | number | Idle time in seconds to reset to splashscreen in main menu |
-| render | [AppRenderSettings]() | Render settings of the app |
+| render | [[AppRenderSettings]] | Render settings of the app |
 | audio | [AppAudioSettings]() | Audio settings of the app |
 | paths | [AppPathSettings]() | Path settings of the app |
 | debug | [AppDebugSettings]() | Debug settings of the app |
