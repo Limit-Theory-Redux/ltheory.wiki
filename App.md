@@ -24,6 +24,6 @@ Path: "./script/Config/App.lua"
 # Methods
 | Method | Returns | Description |
 | --- | --- | --- |
-| getGameMode() | [[GameMode]] | Gets the current gamemode |
-| setGameMode(gamemode: [[GameMode]] | void | Sets the current gamemode |
+| getGameMode() | [[GameModeEnum]] | Gets the current gamemode |
+| setGameMode(gamemode: [[GameModeEnum]] | void | Sets the current gamemode |
 
