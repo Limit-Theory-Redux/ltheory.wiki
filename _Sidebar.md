@@ -1,4 +1,4 @@
 [[LTheory Lua Documentation]]
-- [[Config]]
+- [[App]]
 - [[Classes]]
 - [[Types]]
