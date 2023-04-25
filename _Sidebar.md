@@ -2,5 +2,6 @@
 - [[App]]
 - [[Classes]]
 - [[Types]]
+- [[Systems]]
 
 [[LibPhx Documentation]]
